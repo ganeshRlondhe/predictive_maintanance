@@ -1,0 +1,55 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Heroku
+heroku.exe
+deploy_heroku.bat
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.htmlcover
+.hypothesis/
+.profile
+.pytest_cache/
+.pytest_cache/
+.coverage
+
+# DB/Models (add to Render/Postgres)
+*.db
+*.sqlite
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Node (if any)
+node_modules/
+npm-debug.log*
